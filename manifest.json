@@ -1,0 +1,18 @@
+
+{
+  "id": "/V3R/",
+  "name": "V3R",
+  "short_name": "V3R",
+  "description": "V3R is an AI-powered platform designed to generate smart replies and assist users.",
+  "start_url": "/V3R/",
+  "scope": "/V3R/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "lang": "en",
+  "categories": [
+    "productivity",
+    "utilities"
+  ]
+}
