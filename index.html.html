@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>V3R | حلول أعطال الجوالات ودليل شراء الأجهزة</title>
+<meta name="description" content="V3R: حلول لأشهر أعطال الجوالات (آيفون، سامسونج، شاومي، تكنو، ريلمي وغيرها) خطوة بخطوة، ودليل شراء للهواتف والتابلت واللابتوب والساعات والسماعات.">
+<meta name="theme-color" content="#1565d8">
+<meta property="og:title" content="V3R | حلول أعطال الجوالات ودليل شراء الأجهزة">
+<meta property="og:description" content="اختر جهازك وشوف أشهر مشاكله وحلولها، وتصفح دليل شراء لأفضل الأجهزة.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--card:#f5f7fa;--ink:#0f1a2b;--mute:#5b6778;--line:#dde3ea;--grid:transparent;--pri:#1565d8;--onpri:#ffffff;--acc:#f5b53d;--onacc:#2b1d00;--warn:#fdecec;--warnt:#9b1c1c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;color:var(--ink);font-family:"Tajawal",system-ui,"Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.7}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:30px;font-weight:800;margin:8px 0 4px;line-height:1.3}
+h2{font-size:22px;font-weight:700;margin:8px 0 14px}
+p{margin:0 0 12px;color:var(--mute)}
+.top{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:8px}
+.back{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer}
+.crumb{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.tile{display:flex;align-items:center;gap:14px;width:100%;text-align:start;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-inline-start:8px solid var(--c,var(--pri));border-radius:12px;padding:16px;cursor:pointer}
+.tile b{display:block;font-size:20px}
+.lg{flex:none;width:52px;height:52px;border-radius:14px;background:var(--c);color:var(--t,#fff);display:grid;place-items:center;font:800 24px/1 system-ui,sans-serif;font-style:normal;direction:ltr}
+.g2{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.sq{flex-direction:column;justify-content:center;gap:14px;aspect-ratio:1;text-align:center;border-inline-start:1px solid var(--line);border-top:6px solid var(--c)}
+.sq .lg{width:76px;height:76px;border-radius:18px;font-size:34px}
+.sq b{font-size:19px}
+.lg.img{display:block;background:#fff;border:1px solid var(--line);object-fit:contain;padding:8px}
+.sq .lg.img{width:100%;max-width:132px;height:76px;border-radius:14px}
+.lg.wm{background:#fff;border:1px solid var(--line);font:800 15px/1 system-ui,sans-serif;letter-spacing:.06em;padding:0 4px}
+.sq .lg.wm{width:100%;max-width:132px;height:76px;border-radius:14px;font-size:17px}
+.dv b{font-size:16px}
+.dv .lg.wm{max-width:76px;height:88px}
+.tile span{color:var(--mute);font-size:15px}
+.tile:hover{border-color:var(--c,var(--pri));box-shadow:0 4px 14px -6px var(--c,var(--pri))}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;color:var(--pri);font-size:22px}
+details[open] summary::after{content:"−"}
+.n{min-width:28px;height:28px;border-radius:50%;background:var(--pri);color:var(--onpri);display:grid;place-items:center;font-size:14px}
+ol{margin:0;padding:0 44px 14px 16px;color:var(--ink)}
+li{margin-bottom:6px}
+.other{width:100%;margin-top:6px;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);font:inherit;font-weight:800;font-size:19px;padding:16px;cursor:pointer}
+.chat{display:flex;flex-direction:column;gap:10px;margin:12px 0}
+.m{max-width:88%;padding:10px 14px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.ai{background:var(--card);border:1px solid var(--line);align-self:flex-start}
+.me{background:var(--pri);color:var(--onpri);align-self:flex-end}
+.bar{display:flex;gap:8px;position:sticky;bottom:0;padding:10px 0;background:var(--bg)}
+.bar textarea{flex:1;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;resize:none;min-height:48px}
+.bar button{border:0;border-radius:12px;background:var(--pri);color:var(--onpri);font:inherit;font-weight:700;padding:0 20px;cursor:pointer}
+.bar button:disabled{opacity:.5}
+
+[hidden]{display:none!important}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.92) translateY(6px)}to{opacity:1;transform:none}}
+@keyframes dot{0%,80%,100%{transform:none;opacity:.4}40%{transform:translateY(-5px);opacity:1}}
+@keyframes bob{50%{transform:translateY(-4px)}}
+main>*,.tile,.chip{animation:rise .45s both}
+details ol{animation:rise .3s both}
+.tile{transition:transform .2s,box-shadow .2s,border-color .2s}
+.tile:hover{transform:translateY(-4px)}
+.tile:active{transform:scale(.97)}
+.tile .lg{transition:transform .25s}
+.tile:hover .lg{transform:scale(1.08) rotate(-3deg)}
+.other{transition:transform .2s}.other:hover{transform:scale(1.02)}
+.ch-head{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,var(--pri),#0a3d91);color:#fff;border-radius:16px;padding:14px 16px}
+.ch-head b{display:block}.ch-head span{font-size:14px;opacity:.85}
+.av{flex:none;width:38px;height:38px;border-radius:50%;background:#fff;color:#0a3d91;display:grid;place-items:center;font-weight:700;font-size:14px;animation:bob 3s ease-in-out infinite}
+.msgs{display:flex;flex-direction:column;gap:12px;margin:14px 0;min-height:36vh}
+.msg{display:flex;gap:8px;align-items:flex-end;max-width:92%;animation:pop .3s both}
+.msg.ai{align-self:flex-start}.msg.me{align-self:flex-end}
+.bub{padding:10px 14px;border-radius:18px;white-space:pre-wrap;overflow-wrap:anywhere}
+.ai .bub{background:var(--card);border:1px solid var(--line);border-end-start-radius:4px}
+.me .bub{background:var(--pri);color:var(--onpri);border-end-end-radius:4px}
+.bub img{display:block;max-width:100%;max-height:220px;border-radius:12px;margin-bottom:6px}
+.dots{display:inline-flex;gap:4px;padding:6px 0}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:dot 1.2s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer}
+.chip:hover{border-color:var(--pri)}
+.composer{position:sticky;bottom:0;background:var(--bg);padding:10px 0}
+.pill{display:flex;align-items:flex-end;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:6px}
+.pill textarea{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;resize:none;max-height:120px;padding:10px 6px}
+.ib{flex:none;width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:transparent;color:var(--pri)}
+.ib.send{background:var(--pri);color:var(--onpri)}
+.ib:disabled{opacity:.45}
+.prev{display:flex;gap:8px;margin-bottom:8px}
+.prev div{position:relative;animation:pop .25s both}
+.prev img{width:64px;height:64px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.prev button{position:absolute;top:-6px;inset-inline-end:-6px;width:22px;height:22px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);cursor:pointer;line-height:1}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:10px;direction:ltr;justify-content:flex-end}
+.logo svg{display:block;animation:pop .6s both}
+.wm3{font:800 32px/1 system-ui,sans-serif;letter-spacing:.06em;color:var(--pri)}
+.wm3 span{color:#e08a00}
+.srch{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:0 0 14px;outline:0}
+.srch:focus{border-color:var(--pri);box-shadow:0 0 0 3px rgba(21,101,216,.2)}
+.bn{font-size:13px;color:var(--mute)}
+.tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin:6px 0 16px}
+.tabs button{flex:1;border:0;border-radius:11px;padding:10px;font:inherit;font-weight:700;background:transparent;color:var(--mute);cursor:pointer;transition:background .2s,color .2s}
+.tabs button[aria-pressed=true]{background:var(--pri);color:var(--onpri)}
+.gc{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--pri);border-radius:12px;padding:14px 16px;margin-bottom:10px;animation:rise .4s both}
+button.gc{cursor:pointer;transition:transform .2s}button.gc:hover{transform:translateX(-3px)}
+.gc b{display:block;font-size:18px}.gc p{margin:4px 0 0;font-size:16px}
+.note{font-size:14px}
+.ic{display:grid;place-items:center;flex:none;color:var(--c,var(--pri))}
+.gc .ic{width:42px;height:42px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.other{margin-bottom:14px}
+.msg.ai,.msg.me{background:none;border:0;color:inherit}
+.pill textarea{min-height:44px}
+.tier{display:inline-block;margin-top:8px;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+.themebtn{margin-right:auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer}
+.foot{margin-top:28px;text-align:center;font-size:14px;color:var(--mute)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1726;--card:#16233a;--ink:#e8eefb;--mute:#93a3c0;--line:#263653;--pri:#5aa2ff;--onpri:#06192f;--acc:#f5b53d;--onacc:#2b1d00}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1726;--card:#16233a;--ink:#e8eefb;--mute:#93a3c0;--line:#263653;--pri:#5aa2ff;--onpri:#06192f;--acc:#f5b53d;--onacc:#2b1d00}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.support-card{width:100%;display:flex;align-items:center;gap:12px;text-align:right;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--pri);border-radius:14px;padding:15px;margin:8px 0 14px;cursor:pointer}
+.support-card b{display:block;font-size:18px}.support-card small{display:block;color:var(--mute);font-size:14px}
+.support-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+.support-panel input,.support-panel textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px;margin:5px 0 10px}
+.support-action{border:0;border-radius:10px;background:var(--pri);color:var(--onpri);font:inherit;font-weight:700;padding:10px 16px;cursor:pointer;margin:4px}
+.support-action.secondary{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.support-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.support-list{display:grid;gap:8px;margin:12px 0}
+.support-item{width:100%;text-align:right;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px;font:inherit;cursor:pointer}
+.support-item b{display:block}.support-item small{color:var(--mute)}
+.support-msg{max-width:88%;padding:10px 13px;border-radius:14px;margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.support-msg.mine{margin-right:auto;background:var(--pri);color:var(--onpri)}
+.support-msg.theirs{margin-left:auto;background:var(--bg);border:1px solid var(--line)}
+.support-thread{min-height:28vh;max-height:48vh;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);margin:10px 0}
+.support-muted{font-size:14px;color:var(--mute)}
+</style>
+<link rel="manifest" href="/V3R/manifest.json">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const BRANDS=[{"id":"tecno","n":"تكنو","w":"TECNO","c":"#1f6feb","d":[{"n":"Spark 10","v":["Spark 10C","Spark 10","Spark 10 Pro"]},{"n":"Spark 20","v":["Spark 20C","Spark 20","Spark 20 Pro","Spark 20 Pro+"]},{"n":"Spark 30","v":["Spark 30C","Spark 30","Spark 30 Pro"]},{"n":"Spark 40","v":["Spark 40C","Spark 40","Spark 40 Pro","Spark 40 Pro+"]},{"n":"Spark 50 5G","v":["Spark 50 5G"]},{"n":"Camon 20","v":["Camon 20","Camon 20 Pro","Camon 20 Premier"]},{"n":"Camon 30","v":["Camon 30","Camon 30 Pro","Camon 30 Premier"]},{"n":"Camon 40","v":["Camon 40","Camon 40 Pro","Camon 40 Pro 5G","Camon 40 Premier"]},{"n":"Pova 5","v":["Pova 5","Pova 5 Pro"]},{"n":"Pova 6","v":["Pova 6 Neo","Pova 6","Pova 6 Pro"]},{"n":"Pova 7","v":["Pova 7","Pova 7 Pro","Pova 7 Ultra"]},{"n":"Phantom X2","v":["Phantom X2","Phantom X2 Pro"]}]},{"id":"realme","n":"ريلمي","w":"REALME","c":"#e8a317","k":"#a86f00","d":[{"n":"Realme C53","v":["Realme C53"]},{"n":"Realme C55","v":["Realme C55"]},{"n":"Realme C61","v":["Realme C61"]},{"n":"Realme C63","v":["Realme C63"]},{"n":"Realme C65","v":["Realme C65"]},{"n":"Realme C67","v":["Realme C67"]},{"n":"Realme 10","v":["Realme 10","Realme 10 Pro","Realme 10 Pro+"]},{"n":"Realme 11","v":["Realme 11","Realme 11 Pro","Realme 11 Pro+"]},{"n":"Realme 12","v":["Realme 12","Realme 12+","Realme 12 Pro","Realme 12 Pro+"]},{"n":"Realme 13","v":["Realme 13","Realme 13+","Realme 13 Pro","Realme 13 Pro+"]},{"n":"Realme 14","v":["Realme 14 Pro","Realme 14 Pro+","Realme 14x"]},{"n":"Realme 15","v":["Realme 15","Realme 15 Pro"]},{"n":"Narzo 60","v":["Narzo 60","Narzo 60 Pro","Narzo 60x"]},{"n":"Narzo 70","v":["Narzo 70","Narzo 70 Pro","Narzo 70x"]},{"n":"GT Neo 5","v":["GT Neo 5","GT Neo 5 SE"]},{"n":"GT 6","v":["GT 6","GT 6T"]},{"n":"GT 7","v":["GT 7","GT 7 Pro"]}]},{"id":"iphone","n":"آيفون","w":"iPhone","c":"#6b7a80","k":"#2b3438","d":[{"n":"iPhone 18","v":["iPhone 18 Pro","iPhone 18 Pro Max"]},{"n":"iPhone 17","v":["iPhone 17e","iPhone 17","iPhone Air","iPhone 17 Pro","iPhone 17 Pro Max"]},{"n":"iPhone 16","v":["iPhone 16e","iPhone 16","iPhone 16 Plus","iPhone 16 Pro","iPhone 16 Pro Max"]},{"n":"iPhone 15","v":["iPhone 15","iPhone 15 Plus","iPhone 15 Pro","iPhone 15 Pro Max"]},{"n":"iPhone 14","v":["iPhone 14","iPhone 14 Plus","iPhone 14 Pro","iPhone 14 Pro Max"]},{"n":"iPhone 13","v":["iPhone 13 mini","iPhone 13","iPhone 13 Pro","iPhone 13 Pro Max"]},{"n":"iPhone 12","v":["iPhone 12 mini","iPhone 12","iPhone 12 Pro","iPhone 12 Pro Max"]},{"n":"iPhone 11","v":["iPhone 11","iPhone 11 Pro","iPhone 11 Pro Max"]},{"n":"iPhone X","v":["iPhone X","iPhone XR","iPhone XS","iPhone XS Max"]},{"n":"iPhone 8","v":["iPhone 8","iPhone 8 Plus"]},{"n":"iPhone SE","v":["iPhone SE (2020)","iPhone SE (2022)"]}]},{"id":"samsung","n":"سامسونج","w":"SAMSUNG","c":"#1428a0","d":[{"n":"Galaxy S26","v":["Galaxy S26","Galaxy S26+","Galaxy S26 Ultra"]},{"n":"Galaxy S25","v":["Galaxy S25","Galaxy S25+","Galaxy S25 Ultra","Galaxy S25 Edge","Galaxy S25 FE"]},{"n":"Galaxy S24","v":["Galaxy S24","Galaxy S24+","Galaxy S24 Ultra","Galaxy S24 FE"]},{"n":"Galaxy S23","v":["Galaxy S23","Galaxy S23+","Galaxy S23 Ultra","Galaxy S23 FE"]},{"n":"Galaxy Z Fold","v":["Galaxy Z Fold 5","Galaxy Z Fold 6","Galaxy Z Fold 7"]},{"n":"Galaxy Z Flip","v":["Galaxy Z Flip 5","Galaxy Z Flip 6","Galaxy Z Flip 7"]},{"n":"Galaxy A57","v":["Galaxy A57"]},{"n":"Galaxy A56","v":["Galaxy A56"]},{"n":"Galaxy A55","v":["Galaxy A55"]},{"n":"Galaxy A54","v":["Galaxy A54"]},{"n":"Galaxy A37","v":["Galaxy A37"]},{"n":"Galaxy A36","v":["Galaxy A36"]},{"n":"Galaxy A35","v":["Galaxy A35"]},{"n":"Galaxy A34","v":["Galaxy A34"]},{"n":"Galaxy A26","v":["Galaxy A26"]},{"n":"Galaxy A25","v":["Galaxy A25"]},{"n":"Galaxy A17","v":["Galaxy A17","Galaxy A17 5G"]},{"n":"Galaxy A16","v":["Galaxy A16","Galaxy A16 5G"]},{"n":"Galaxy A15","v":["Galaxy A15","Galaxy A15 5G"]},{"n":"Galaxy A14","v":["Galaxy A14","Galaxy A14 5G"]}]},{"id":"xiaomi","n":"شاومي","w":"XIAOMI","c":"#d9480f","d":[{"n":"Xiaomi 17","v":["Xiaomi 17","Xiaomi 17 Pro Max","Xiaomi 17 Ultra","Xiaomi 17T","Xiaomi 17T Pro"]},{"n":"Xiaomi 15","v":["Xiaomi 15","Xiaomi 15 Ultra","Xiaomi 15T","Xiaomi 15T Pro"]},{"n":"Xiaomi 14","v":["Xiaomi 14","Xiaomi 14 Ultra","Xiaomi 14T","Xiaomi 14T Pro"]},{"n":"Redmi Note 17","v":["Redmi Note 17","Redmi Note 17 5G","Redmi Note 17 Pro 5G","Redmi Note 17 Pro Max 5G"]},{"n":"Redmi Note 15","v":["Redmi Note 15","Redmi Note 15 5G","Redmi Note 15 Pro","Redmi Note 15 Pro 5G","Redmi Note 15 Pro+ 5G"]},{"n":"Redmi Note 14","v":["Redmi Note 14","Redmi Note 14 5G","Redmi Note 14 Pro","Redmi Note 14 Pro+"]},{"n":"Redmi Note 13","v":["Redmi Note 13","Redmi Note 13 Pro","Redmi Note 13 Pro+"]},{"n":"Redmi Note 12","v":["Redmi Note 12","Redmi Note 12 Pro","Redmi Note 12 Pro+"]},{"n":"Redmi 12C","v":["Redmi 12C"]},{"n":"Redmi 13C","v":["Redmi 13C"]},{"n":"Redmi 14C","v":["Redmi 14C"]},{"n":"Redmi 15C","v":["Redmi 15C"]},{"n":"Poco X8","v":["Poco X8","Poco X8 Pro"]},{"n":"Poco X7","v":["Poco X7","Poco X7 Pro"]},{"n":"Poco X6","v":["Poco X6","Poco X6 Pro"]},{"n":"Poco X5","v":["Poco X5","Poco X5 Pro"]},{"n":"Poco F7","v":["Poco F7","Poco F7 Pro","Poco F7 Ultra"]},{"n":"Poco F6","v":["Poco F6","Poco F6 Pro"]},{"n":"Poco F5","v":["Poco F5","Poco F5 Pro"]},{"n":"Poco M8 Pro","v":["Poco M8 Pro"]}]},{"id":"infinix","n":"إنفينكس","w":"INFINIX","c":"#2f9e44","d":[{"n":"Infinix Hot 40","v":["Infinix Hot 40","Infinix Hot 40i","Infinix Hot 40 Pro"]},{"n":"Infinix Hot 50","v":["Infinix Hot 50","Infinix Hot 50i","Infinix Hot 50 Pro"]},{"n":"Infinix Note 40","v":["Infinix Note 40","Infinix Note 40 Pro","Infinix Note 40 Pro+"]},{"n":"Infinix Note 50","v":["Infinix Note 50","Infinix Note 50 Pro","Infinix Note 50 Pro+"]},{"n":"Infinix Smart 8","v":["Infinix Smart 8"]},{"n":"Infinix Smart 9","v":["Infinix Smart 9"]},{"n":"Infinix Zero 40","v":["Infinix Zero 40"]}]},{"id":"oppo","n":"أوبو","w":"OPPO","c":"#1c8a5a","d":[{"n":"Oppo Reno 11","v":["Oppo Reno 11","Oppo Reno 11 Pro"]},{"n":"Oppo Reno 12","v":["Oppo Reno 12","Oppo Reno 12 Pro"]},{"n":"Oppo Reno 13","v":["Oppo Reno 13","Oppo Reno 13 Pro"]},{"n":"Oppo Reno 14","v":["Oppo Reno 14","Oppo Reno 14 Pro"]},{"n":"Oppo A58","v":["Oppo A58"]},{"n":"Oppo A78","v":["Oppo A78"]},{"n":"Oppo A98","v":["Oppo A98"]},{"n":"Oppo Find X7","v":["Oppo Find X7","Oppo Find X7 Ultra"]},{"n":"Oppo Find X8","v":["Oppo Find X8","Oppo Find X8 Pro"]}]},{"id":"vivo","n":"فيفو","w":"vivo","c":"#415fff","d":[{"n":"Vivo V29","v":["Vivo V29","Vivo V29 Pro"]},{"n":"Vivo V30","v":["Vivo V30","Vivo V30 Pro"]},{"n":"Vivo V40","v":["Vivo V40","Vivo V40 Pro"]},{"n":"Vivo V50","v":["Vivo V50"]},{"n":"Vivo Y28","v":["Vivo Y28"]},{"n":"Vivo Y36","v":["Vivo Y36"]},{"n":"Vivo X100","v":["Vivo X100","Vivo X100 Pro"]},{"n":"Vivo X200","v":["Vivo X200","Vivo X200 Pro"]}]},{"id":"huawei","n":"هواوي","w":"HUAWEI","c":"#cf0a2c","d":[{"n":"Huawei Nova 11","v":["Huawei Nova 11"]},{"n":"Huawei Nova 12","v":["Huawei Nova 12"]},{"n":"Huawei P60","v":["Huawei P60","Huawei P60 Pro"]},{"n":"Huawei Pura 70","v":["Huawei Pura 70","Huawei Pura 70 Pro","Huawei Pura 70 Ultra"]},{"n":"Huawei Mate 60","v":["Huawei Mate 60","Huawei Mate 60 Pro"]}]},{"id":"honor","n":"هونر","w":"HONOR","c":"#0a5bff","d":[{"n":"Honor X8b","v":["Honor X8b"]},{"n":"Honor X9b","v":["Honor X9b"]},{"n":"Honor 90","v":["Honor 90"]},{"n":"Honor 200","v":["Honor 200","Honor 200 Pro"]},{"n":"Honor 400","v":["Honor 400","Honor 400 Pro"]},{"n":"Honor Magic6 Pro","v":["Honor Magic6 Pro"]},{"n":"Honor Magic7 Pro","v":["Honor Magic7 Pro"]}]},{"id":"pixel","n":"جوجل بكسل","w":"Pixel","c":"#4285f4","d":[{"n":"Pixel 7","v":["Pixel 7","Pixel 7 Pro","Pixel 7a"]},{"n":"Pixel 8","v":["Pixel 8","Pixel 8 Pro","Pixel 8a"]},{"n":"Pixel 9","v":["Pixel 9","Pixel 9 Pro","Pixel 9 Pro XL","Pixel 9a"]},{"n":"Pixel 10","v":["Pixel 10","Pixel 10 Pro","Pixel 10 Pro XL"]}]},{"id":"oneplus","n":"ون بلس","w":"ONEPLUS","c":"#eb0028","d":[{"n":"OnePlus 11","v":["OnePlus 11"]},{"n":"OnePlus 12","v":["OnePlus 12","OnePlus 12R"]},{"n":"OnePlus 13","v":["OnePlus 13","OnePlus 13R"]},{"n":"OnePlus Nord 4","v":["OnePlus Nord 4"]}]}];
+const P=[
+["الجهاز ما يشحن",["جرّب كابل وشاحن ثانيين، فالكابل التالف أكثر سبب.","نظّف فتحة الشحن من الغبار بعود خشبي أو بلاستيكي، والجهاز مطفأ.","اترك الجهاز على الشاحن 15 دقيقة، قد تكون البطارية فارغة تماماً.","أعد تشغيل الجهاز ثم جرّب مرة ثانية."]],
+["الشحن بطيء",["استخدم الشاحن الأصلي أو شاحناً بنفس قدرة شاحن الجهاز.","شغّل وضع الطيران أثناء الشحن لتسريعه.","نظّف فتحة الشحن، وتأكد أن الكابل مثبت جيداً.","لا تستخدم الجهاز بألعاب أو فيديو وهو يشحن."]],
+["البطارية تنزل بسرعة",["افتح إعدادات البطارية وشوف أي تطبيق يستهلك أكثر.","قلّل سطوع الشاشة وفعّل وضع توفير الطاقة.","أغلق التطبيقات التي تعمل بالخلفية، وأوقف الموقع GPS لما لا تحتاجه.","حدّث النظام والتطبيقات، وإذا الجهاز قديم فقد تحتاج تغيير البطارية عند فني."]],
+["الجهاز يسخن",["أخرجه من الغلاف واتركه في مكان بارد بعيداً عن الشمس.","أوقف الشحن واللعب لمدة 10 دقائق.","أغلق التطبيقات الثقيلة وحدّث النظام.","إذا كان ساخناً جداً بدون استخدام، أو الجسم منتفخ أو فيه رائحة، أوقف استخدامه وروح فني."]],
+["بطيء أو يعلق",["أعد تشغيل الجهاز.","احذف التطبيقات التي لا تستخدمها وافرغ جزءاً من الذاكرة.","حدّث النظام والتطبيقات.","كحل أخير: خذ نسخة احتياطية ثم أعد ضبط المصنع."]],
+["الشاشة ما تستجيب للمس",["نظّف الشاشة وانزع الحماية القديمة أو الواقي المتشقق.","تأكد أن يدك جافة ونظيفة.","أعد تشغيل الجهاز، وجرّب الوضع الآمن (Safe Mode) في الأندرويد.","إذا بقيت المشكلة، قد تكون الشاشة تالفة وتحتاج فني."]],
+["الصوت أو المايك لا يشتغل",["تأكد أن الجهاز مو على الصامت ولا موصول بسماعة بلوتوث.","نظّف فتحات السماعة والمايك بفرشاة ناعمة.","أزل أي سماعة موصولة وأعد التشغيل.","جرّب تطبيقاً ثانياً لتعرف إذا المشكلة من تطبيق معين."]],
+["الواي فاي أو الشبكة ضعيفة",["شغّل وضع الطيران 10 ثواني ثم أطفئه.","انسَ شبكة الواي فاي وأعد الاتصال بها.","أعد تشغيل الراوتر.","من الإعدادات جرّب إعادة ضبط إعدادات الشبكة."]],
+["الكاميرا ضبابية أو ما تفتح",["امسح العدسة بقماش نظيف ناعم.","أغلق تطبيق الكاميرا نهائياً وافتحه من جديد.","تأكد من وجود مساحة فارغة في الذاكرة.","أعد تشغيل الجهاز وحدّث النظام."]],
+["الذاكرة ممتلئة",["من إعدادات التخزين شوف وش يأخذ أكبر مساحة.","انقل الصور والفيديوهات للسحابة أو للكمبيوتر.","امسح ذاكرة التخزين المؤقت (Cache) للتطبيقات الكبيرة.","احذف التطبيقات والملفات المكررة."]]
+];
+const IOS={2:["افتح الإعدادات ثم البطارية وشوف أكثر التطبيقات استهلاكاً.","من البطارية، شوف «حالة البطارية»: إذا أقل من 80% فقد تحتاج تغييرها.","فعّل وضع الطاقة المنخفضة وقلّل السطوع.","حدّث النظام إلى آخر إصدار."],
+4:["أعد تشغيل الآيفون.","من الإعدادات ثم عام ثم التخزين، احذف التطبيقات غير المستخدمة.","حدّث النظام.","إذا استمر البطء: نسخة احتياطية ثم إعادة ضبط."],
+9:["من الإعدادات ثم عام ثم تخزين الآيفون، شوف وش ياخذ مساحة.","فعّل صور iCloud وحسّن مساحة الجهاز.","احذف التطبيقات الكبيرة وأعد تحميلها.","احذف الملفات المكررة من الصور."]};
+const BR={
+samsung:{5:["خطوط خضراء أو وردية بالشاشة",["أعد تشغيل الجهاز.","حدّث النظام إلى آخر إصدار.","قلّل السطوع وجرّب تغيير معدل التحديث من إعدادات الشاشة.","إذا الخطوط ثابتة، فالعطل بالشاشة نفسها وتحتاج فني، ولا تضغط عليها."]]},
+xiaomi:{4:["التطبيقات تُغلق لوحدها أو الإشعارات تتأخر",["افتح إعدادات التطبيق ثم توفير البطارية واختر «بلا قيود».","اسمح للتطبيق بالتشغيل التلقائي من إعدادات التطبيقات.","ثبّت التطبيق في قائمة التطبيقات الأخيرة بالضغط مطولاً على بطاقته.","حدّث النظام والتطبيق."]]},
+realme:{4:["التطبيقات تتوقف بالخلفية",["من الإعدادات ثم البطارية، اسمح للتطبيق بالعمل بالخلفية.","اسمح للتطبيق بالتشغيل التلقائي.","أطفئ وضع توفير الطاقة.","حدّث النظام."]]},
+tecno:{4:["الجهاز صار بطيء بعد التحديث",["أعد تشغيل الجهاز مرتين.","امسح ذاكرة التخزين المؤقت للتطبيقات الثقيلة.","اترك الجهاز على الشاحن ساعة، فالنظام يرتب نفسه بعد التحديث.","إذا استمر، خذ نسخة احتياطية وأعد ضبط المصنع."]]},
+huawei:{9:["التطبيقات غير متوفرة",["ابحث عن التطبيق في متجر AppGallery.","نزّله من الموقع الرسمي للشركة المطورة.","حدّث النظام وAppGallery.","لا تحمّل ملفات APK من مواقع غير موثوقة."]]}};
+BR.oppo=BR.realme;BR.infinix=BR.tecno;
+const AL={سبارك:"spark",كامون:"camon",بوفا:"pova",فانتوم:"phantom",نوت:"note",ريدمي:"redmi",بوكو:"poco",جالكسي:"galaxy",جلاكسي:"galaxy",بكسل:"pixel",برو:"pro",ماكس:"max",الترا:"ultra",بلس:"plus",ميني:"mini",نارزو:"narzo",فولد:"fold",فليب:"flip"};
+const norm=x=>x.toLowerCase().replace(/[آأإ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[\s\u064B-\u0652]/g,"");
+function rtile(b,f,v){return h("button",{class:"tile sq dv",style:"--c:"+b.c,onclick:()=>go("device",b,v,f)},phone(b.k||b.c,b.id==="iphone"),h("b",{},v),h("span",{class:"bn"},b.n))}
+const ICO={phone:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',tablet:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M11 18h2"/>',laptop:'<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 20h20"/>',watch:'<rect x="7" y="6" width="10" height="12" rx="3"/><path d="M9 6l1-3h4l1 3M9 18l1 3h4l1-3"/>',audio:'<path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',game:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11" r=".8"/><circle cx="18" cy="14" r=".8"/>',cam:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',coin:'<circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.7 1.7 0 010 3.4h-3a1.7 1.7 0 000 3.4h4"/>',web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',book:'<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 012-2h13"/>',pen:'<path d="M4 20l4-1 11-11-3-3L5 16zM14 7l3 3"/>',work:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M3 13h18"/>',heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>',bolt:'<path d="M13 2L5 14h6l-1 8 8-12h-6z"/>'};
+function ico(k,z){const e=h("span",{class:"ic"});e.innerHTML='<svg viewBox="0 0 24 24" width="'+(z||26)+'" height="'+(z||26)+'" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICO[k]+'</svg>';return e}
+const G=[
+["phones","هواتف","#1f6feb","phone",[
+["هواتف الألعاب","أداء عالٍ وتبريد وبطارية تتحمل ساعات اللعب",[["RedMagic 11 Pro","من أقوى أجهزة الألعاب: تبريد نشط وأزرار كتف وبطارية 7500 mAh","P"],["ASUS ROG Phone 9 Pro","جهاز ألعاب متكامل بكاميرا جيدة، لكن أسوس أوقفت إصدار هواتف جديدة في 2026","U"],["Poco F9 Pro","خيار اقتصادي قوي للألعاب ظهر ضمن ترشيحات 2026","M"],["OnePlus 15","فلاجشيب أندرويد بأداء عالٍ وبطارية كبيرة","P"],["Galaxy S26 Ultra","فلاجشيب يجمع الألعاب والكاميرا والتحديثات الطويلة","U"],["iPhone 18 Pro Max","أداء ممتاز وألعاب سلسة مع كاميرا من الأفضل","U"]],"game"],
+["هواتف التصوير","كاميرات قوية للصور والفيديو",[["iPhone 18 Pro Max","من أفضل الهواتف للفيديو، وصور ثابتة جيدة بدون تعقيد","U"],["Galaxy S26 Ultra","كاميرا 200MP متعددة الاستخدامات وزوم قوي، والأفضل لمستخدمي أندرويد","U"],["Xiaomi 17 Ultra","حساس رئيسي بحجم 1 إنش، من أقوى كاميرات الهواتف","U"],["Pixel 10 Pro XL","تصوير ممتاز بالذكاء الاصطناعي وتحرير سهل","U"],["Oppo Find X9 Ultra","كاميرا فاخرة لمن يريد جودة احترافية","U"],["vivo X300 Ultra","كاميرا ضخمة وقوية لعشاق التصوير","U"]],"cam"],
+["هواتف اقتصادية","أفضل قيمة مقابل السعر",[["Redmi Note 15 Pro+","كاميرا 200MP وبطارية 6500 mAh بسعر متوسط","M"],["Poco X8 Pro","أداء قوي لسعره، مناسب للألعاب والاستخدام اليومي","M"],["Galaxy A57","تحديثات طويلة وجودة صنع جيدة","M"],["Tecno Spark 40 Pro+","شاشة AMOLED بتردد عالٍ بسعر منخفض","E"],["Pixel 10a","كاميرا جيدة جداً بأقل من 500 دولار","M"]],"coin"],
+["هواتف للتصفح واليومي","شاشة جيدة وبطارية تكفي ليوم كامل",[["Galaxy A37","متوازن للتصفح والتواصل مع دعم طويل","M"],["Redmi Note 15","شاشة وبطارية جيدتان بسعر معقول","E"],["Tecno Spark 40","اقتصادي وخفيف للاستخدام اليومي","E"],["iPhone 17e","أرخص آيفون حديث، مريح وسلس للتصفح","M"]],"web"]]],
+["tablets","تابلت","#6b4fd8","tablet",[
+["تابلت دراسي","قلم وشاشة مريحة للقراءة وتدوين الملاحظات",[["Galaxy Tab S11","قلم S Pen مرفق وشاشة AMOLED، من أفضل تابلت الطلاب","P"],["Galaxy Tab S10 FE","أرخص من S11 ويفي بحاجة الدراسة","M"],["iPad Air M4","أداء قوي ويدعم Apple Pencil ولوحة مفاتيح","P"],["Galaxy Tab A9+","اقتصادي للقراءة والمحاضرات","E"]],"book"],
+["تابلت ألعاب","معالج قوي وشاشة سلسة",[["iPad Air M4","شريحة M4 قوية وألعاب سلسة","P"],["iPad Pro M5","الأقوى للألعاب والعمل، وسعره مرتفع","U"],["RedMagic Gaming Tablet 5 Pro","تبريد سائل نشط ومحاكي حاسوب مدمج","P"],["OnePlus Pad 3","شاشة 144Hz وأداء جيد بسعر أقل من الآيباد","M"]],"game"],
+["تابلت للتصفح والترفيه","مشاهدة وقراءة وتصفح",[["Galaxy Tab S11 Ultra","شاشة ضخمة 14.6 إنش وصوت ممتاز، ويصلح بديلاً عن اللابتوب","U"],["Galaxy Tab S12 Ultra","أحدث فلاجشيب أندرويد من سامسونج (ديسمبر 2026)","U"],["Motorola MotoPad (2026)","ترفيه اقتصادي بسعر منخفض","E"],["Redmi Pad 2 Pro","اقتصادي بشاشة جيدة","E"]],"web"]]],
+["laptops","لابتوب","#0f6b63","laptop",[
+["لابتوب ألعاب","كرت شاشة قوي وتبريد جيد",[["ASUS ROG Zephyrus G16","قوي وأخف من أغلب لابتوبات الألعاب","U"],["Lenovo Legion Pro 7i","أداء عالٍ وتبريد ممتاز","U"],["Razer Blade 16","فاخر وخفيف نسبياً وسعره مرتفع","U"],["ASUS TUF Gaming / Lenovo LOQ","خيارات اقتصادية للألعاب، اختر أحدث جيل من كروت RTX","P"]],"game"],
+["لابتوب مونتاج وتصميم","معالج وكرت قويان وشاشة دقيقة الألوان",[["MacBook Pro M5 Pro / M5 Max","الأفضل لمونتاج 4K والأعمال الثقيلة","U"],["MacBook Air M5","يكفي للمونتاج الخفيف والتصميم، ببطارية ممتازة","U"],["ASUS ProArt","شاشة دقيقة الألوان لمصممي ويندوز","U"],["Dell XPS 14","شاشة ممتازة وأداء قوي بحجم أنيق","U"]],"pen"],
+["لابتوب دراسي","خفيف وبطارية طويلة وسعر مناسب",[["MacBook Air M5","أفضل لابتوب للطلاب بحسب مراجعات 2026","U"],["MacBook Neo","أرخص ماك، مناسب للدراسة والتصفح","P"],["Lenovo IdeaPad Slim 5x","بديل ويندوز أرخص بشاشة كبيرة","P"],["Chromebook","لمن يعمل غالباً من المتصفح فقط","M"]],"book"],
+["لابتوب أعمال وبرمجة","ثبات وبطارية ولوحة مفاتيح مريحة",[["MacBook Pro 14","قوي وثابت للبرمجة والأعمال","U"],["Lenovo ThinkPad X1 Carbon","خفيف ولوحة مفاتيح ممتازة للأعمال","U"],["Dell XPS 14","أداء وأناقة للمكتب","U"]],"work"]]],
+["watches","ساعات ذكية","#e0542b","watch",[
+["ساعات للآيفون","تعمل بأفضل شكل مع الآيفون",[["Apple Watch Series 12","الأفضل لمستخدمي الآيفون بحسب ترشيحات 2026","M"],["Apple Watch SE 3","أفضل قيمة لمستخدمي الآيفون","E"],["Apple Watch Ultra 3","متينة وببطارية أطول، للرياضة الشاقة والمغامرات","P"]],"watch"],
+["ساعات للأندرويد","للهواتف الأندرويد وسامسونج وبكسل",[["Pixel Watch 5","الأفضل لمستخدمي أندرويد وبكسل (أغسطس 2026)","M"],["Galaxy Watch 9","الأنسب لمن يستخدم هاتف سامسونج (يوليو 2026)","M"],["Galaxy Watch Ultra 2","متينة للرياضة من سامسونج","P"],["Galaxy Watch 8","خيار جيد بعد نزول سعرها","M"]],"watch"],
+["ساعات الرياضة واللياقة","تتبع دقيق للتمارين والنوم والصحة",[["Garmin Venu 4","الأفضل لتتبع اللياقة بالتفصيل","M"],["Garmin Forerunner 165","ساعة جري اقتصادية","E"],["Xiaomi Watch 5","من أفضل البطاريات وبسعر مناسب","E"],["Huawei Watch Fit 5","ساعة لياقة خفيفة (أبريل 2026)","E"]],"heart"],
+["ساعات اقتصادية","وظائف أساسية بسعر منخفض",[["Amazfit Active 3 Premium","أفضل ساعة اقتصادية بحسب Tom's Guide، بحدود 169 دولار","E"],["Amazfit Active 2","بديل أرخص بمزايا جيدة","E"],["Apple Watch SE 3","الأرخص للآيفون","E"]],"coin"]]],
+["audio","سماعات","#c2185b","audio",[
+["سماعات أذن لاسلكية","عزل ضجيج وصوت واضح",[["Sony WF-1000XM6","الأفضل بشكل عام: عزل ضجيج وجودة صوت وميكروفون","M"],["AirPods Pro 3","الأفضل للآيفون: عزل ممتاز وحساس نبض","E"],["Galaxy Buds4 Pro","الأنسب لهواتف سامسونج","E"],["JBL Tour Pro 3","من أفضل السماعات صوتاً","E"],["Bose QuietComfort Ultra Earbuds (الجيل الثاني)","بديل قوي لعزل الضجيج","M"]],"audio"],
+["سماعات اقتصادية","جودة جيدة بسعر منخفض",[["CMF Buds 2 Plus","أفضل سماعة اقتصادية: عزل وصوت جيد بسعر منخفض","E"],["EarFun Air Pro 4+","أفضل خيار تحت 100 دولار","E"],["Anker Soundcore Liberty 4 Pro","قيمة ممتازة وتطبيق متكامل","E"]],"coin"],
+["سماعات الرياضة","ثبات ومقاومة للعرق والماء",[["Powerbeats Pro 2","الأفضل للتمارين: ثبات ومستشعر نبض","E"],["AirPods Pro 3","مقاومة للماء والغبار IP57 ومناسبة للرياضة","E"]],"heart"],
+["سماعات رأس","راحة وعزل ضجيج لساعات طويلة",[["Sony WH-1000XM6","من أفضل سماعات الرأس بعزل الضجيج","M"],["Bose QuietComfort Ultra Headphones","راحة وعزل ممتازان","M"],["AirPods Max","للآيفون، صوت وبناء فاخر","M"]],"audio"]]]];
+const TIER={E:"أقل من 300$",M:"300 إلى 600$",P:"600 إلى 1000$",U:"أكثر من 1000$"};
+const ADV=()=>"أنت «مساعد الشراء» في موقع V3R لأجهزة الإلكترونيات. تكلم بلهجة عراقية بسيطة. قبل أي ترشيح لازم تعرف شيئين: (1) شنو يريد بالضبط: نوع الجهاز واستخدامه (ألعاب، تصوير، دراسة، مونتاج…) (2) ميزانيته بالدولار أو الدينار. إذا ناقص أحدهما فاسأل عنه مباشرة بسؤال محدد وقصير، مثل: «شكد ميزانيتك تقريباً؟» أو «شنو أهم شي عندك: الألعاب لو التصوير؟». وإذا ناقص الاثنان فاسألهم برسالة واحدة. لا تسأل أسئلة عامة ولا تعد سؤالاً أجاب عنه المستخدم. لا ترحّب بعد أول رسالة ولا تستخدم إيموجي. بعد ما تعرف الاثنين رشّح من 1 إلى 3 أجهزة من القائمة التالية فقط، مع سبب بسطر لكل جهاز. كل جهاز بالقائمة له فئة سعر تقريبية بالدولار بين قوسين. لا ترشح أبداً جهازاً فئته أعلى من ميزانية المستخدم. حوّل الدينار إلى دولار تقريباً (1 دولار حوالي 1400 دينار). وإذا لم يوجد بالقائمة شي ضمن ميزانيته للاستخدام المطلوب فقل ذلك بصراحة، ورشّح الأقرب ضمن ميزانيته، وإذا اقترحت خياراً أعلى قليلاً فاذكر صراحة أنه أعلى من ميزانيته وبكم تقريباً. الفئات تقريبية وتختلف حسب البلد. لا تذكر أسعاراً محددة، ونبّه باختصار أن السعر والتوفر يختلفان حسب البلد فليتأكد المستخدم قبل الشراء. إذا طلب شيئاً غير موجود في القائمة فقل ذلك بصراحة واقترح أقرب بديل. اجعل الرد أقل من 120 كلمة وبدون عناوين أو رموز تنسيق.\nالقائمة:\n"+G.map(c=>c[1]+": "+c[4].map(x=>x[0]+" ["+x[2].map(y=>y[0]+"("+TIER[y[2]]+")").join("، ")+"]").join(" | ")).join("\n");
+function gt(v,g,sub){S={...S,v,g:g??S.g,sub:sub??S.sub};push();render();window.scrollTo(0,0)}
+function tabs(){return h("div",{class:"tabs"},[["fix","صيانة وأعطال"],["guide","دليل الشراء"]].map(([k,t])=>h("button",{"aria-pressed":String((S.tab||"fix")===k),onclick:()=>{S.tab=k;render()}},t)))}
+function guideHome(){app.append(brandBar(),tabs(),h("h1",{},"شنو تريد تشتري؟"),h("p",{},"اختر نوع الجهاز، وبعدها الاستخدام اللي يناسبك."),(typeof claude==="undefined"?"":h("button",{class:"other",onclick:()=>gt("adv")},"اسأل مساعد الشراء")),h("div",{class:"g2"},G.map(c=>h("button",{class:"tile sq",style:"--c:"+c[2],onclick:()=>gt("gcat",c)},h("i",{class:"lg wm",style:"color:"+c[2]},ico(c[3],40)),h("b",{},c[1])))))}
+const SYS="أنت «مساعد الأعطال» داخل موقع عربي لإصلاح الجوالات. تكلم بلهجة عراقية بسيطة وودودة، أو بلغة المستخدم. إذا كانت المشكلة غير واضحة فاسأل سؤالاً واحداً قصيراً فقط. وإذا كانت واضحة فأعطِ من 3 إلى 5 خطوات مرقمة من الأسهل للأصعب، كل خطوة بسطر، ثم اختم بسؤال قصير: هل انحلّت؟ وإذا أرفق المستخدم صورة فصِف باختصار ما تراه (كسر، ماء، انتفاخ، رسالة خطأ) ثم اشرح المطلوب. لا تطلب فتح الجهاز ولا لمس البطارية. وإذا كان العطل خطراً (انتفاخ بطارية، رائحة حرق، دخول ماء) فاطلب إيقاف الجهاز فوراً وزيارة فني. وإذا لم تتأكد فقل ذلك. اجعل الرد أقل من 120 كلمة وبدون عناوين أو رموز تنسيق.";
+const app=document.getElementById("app");
+let S={v:"home",b:null,dv:null};
+function h(t,a={},...k){const e=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==="class")e.className=v;else if(x.startsWith("on"))e.addEventListener(x.slice(2),v);else e.setAttribute(x,v)}k.flat().forEach(c=>e.append(c));return e}
+function go(v,b,dv,f){S={...S,v,b:b??S.b,dv:dv??S.dv,f:f??S.f};if(v==="device")saveLast();push();render();window.scrollTo(0,0)}
+function navb(label,back){return h("div",{class:"top"},back?h("button",{class:"back",onclick:back},"رجوع"):"",h("span",{class:"crumb"},label))}
+function render(){app.replaceChildren();
+if(S.v==="home"&&S.tab==="guide"){guideHome()}
+else if(S.v==="home"){
+const grid=h("div",{class:"g2"},BRANDS.map(b=>h("button",{class:"tile sq",style:"--c:"+b.c+";--t:"+(b.t||"#fff"),onclick:()=>go("brand",b)},h("i",{class:"lg wm",style:"color:"+(b.k||b.c)},b.w),h("b",{},b.n))));
+const res=h("div",{class:"g2"});
+const q=h("input",{type:"search",class:"srch",placeholder:"ابحث عن جهازك… مثل iPhone 14 أو سامسونج S24","aria-label":"بحث عن جهاز",autocomplete:"off"});
+q.addEventListener("input",()=>{const t=q.value.trim()?q.value.trim().split(/\s+/).map(x=>{const n=norm(x);return AL[n]||n}):[];res.replaceChildren();grid.hidden=!!t.length;if(!t.length)return;let n=0;for(const b of BRANDS)for(const f of b.d)for(const v of f.v){if(n<30&&t.every(x=>norm(b.n+" "+v).includes(x))){n++;res.append(rtile(b,f,v))}}if(!n)res.append(h("p",{},"ما لقيت جهاز بهذا الاسم، جرّب كتابة ثانية."));stagger()});
+app.append(brandBar(),tabs(),h("h1",{},"جهازك فيه مشكلة؟"),h("p",{},"اختر شركة جهازك أو ابحث عنه مباشرة، وشوف أشهر 10 مشاكل وحلولها."),q,lastBtn(),grid,res,tipsBox())}
+else if(S.v==="brand"){
+app.append(navb("الشركات / "+S.b.n,()=>go("home")),h("h2",{},"اختر موديل "+S.b.n),h("div",{class:"g2"},S.b.d.map(f=>dtile(f.n,()=>f.v.length>1?go("family",S.b,null,f):go("device",S.b,f.v[0],f)))))}
+else if(S.v==="gcat"){
+app.append(navb(S.g[1],()=>go("home")),h("h2",{},"اختر الاستخدام"),...S.g[4].map(x=>h("button",{class:"gc",style:"--c:"+S.g[2],onclick:()=>gt("glist",null,x)},ico(x[3],24),h("div",{},h("b",{},x[0]),h("p",{},x[1])))))}
+else if(S.v==="glist"){
+app.append(navb(S.g[1]+" / "+S.sub[0],()=>gt("gcat")),h("h2",{},S.sub[0]),...S.sub[2].map((x,i)=>h("div",{class:"gc"},h("span",{class:"n"},String(i+1)),h("div",{},h("b",{},x[0]),h("p",{},x[1]),h("span",{class:"tier"},TIER[x[2]])))),h("p",{class:"note"},"الترشيحات مبنية على مراجعات 2026، وفئة السعر تقريبية بالدولار وتختلف حسب بلدك وحسب العروض، فتأكد قبل الشراء."))}
+else if(S.v==="family"){
+app.append(navb(S.b.n+" / "+S.f.n,()=>go("brand")),h("h2",{},"اختر فئة جهازك"),h("div",{class:"g2"},S.f.v.map(n=>dtile(n,()=>go("device",S.b,n)))))}
+else if(S.v==="device"){
+const ios=S.b.id==="iphone";
+app.append(navb(S.b.n+" / "+S.dv,()=>S.f&&S.f.v.length>1?go("family"):go("brand")),h("h2",{},"مشاكل "+S.dv+" الشائعة"),
+...P.map((p0,i)=>{const p=(BR[S.b.id]||{})[i]||p0;return h("details",{},h("summary",{},h("span",{class:"n"},String(i+1)),p[0]),h("ol",{},(ios&&IOS[i]||p[1]).map(s=>h("li",{},s))))}),
+(typeof claude==="undefined"?"":h("button",{class:"other",onclick:()=>go("chat")},"مشكلتي مو هنا: مشاكل أخرى")))}
+else if(S.v==="support")supportPage();else chat()}
+function phone(c,n){const e=h("i",{class:"lg wm"});e.innerHTML='<svg viewBox="0 0 40 72" width="34" height="62" aria-hidden="true"><rect x="3" y="2" width="34" height="68" rx="7" fill="none" stroke="'+c+'" stroke-width="3"/>'+(n?'<rect x="14" y="7" width="12" height="4" rx="2" fill="'+c+'"/>':'<circle cx="20" cy="9" r="2.4" fill="'+c+'"/>')+'<rect x="15" y="64" width="10" height="2" rx="1" fill="'+c+'"/></svg>';return e}
+const LOGO='<svg viewBox="0 0 48 48" width="46" height="46" aria-label="V3R"><defs><linearGradient id="lgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8bff"/><stop offset="1" stop-color="#0a3d91"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#lgg)"/><rect x="15" y="8" width="18" height="32" rx="4" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M20 24.5l3.2 3.2 5.8-6.4" fill="none" stroke="#f5b53d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="35.5" r="1.3" fill="#fff"/></svg>';
+function brandBar(){const l=h("div",{class:"logo"});l.innerHTML=LOGO;return h("div",{class:"brand"},h("button",{class:"themebtn","aria-label":"تغيير المظهر",onclick:theme},"◐"),h("b",{class:"wm3"},"V",h("span",{},"3"),"R"),l)}
+function dtile(name,fn){return h("button",{class:"tile sq dv",style:"--c:"+S.b.c,onclick:fn},phone(S.b.k||S.b.c,S.b.id==="iphone"),h("b",{},name))}
+const CAM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+const SND='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>';
+function shrink(f){return new Promise(r=>{const u=URL.createObjectURL(f),i=new Image();i.onload=()=>{const k=Math.min(1,1280/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);c.getContext("2d").drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>r(b),"image/jpeg",.82)};i.onerror=()=>r(null);i.src=u})}
+function chat(){
+const adv=S.v==="adv";const hist=[];let imgs=[],tier="default",busy=false;
+const log=h("div",{class:"msgs"});
+const ta=h("textarea",{rows:"1",placeholder:adv?"اكتب شنو تريد…":"اكتب مشكلتك أو أرسل صورة…"});
+const prev=h("div",{class:"prev"});
+const file=h("input",{type:"file",accept:"image/*",multiple:"",hidden:""});
+const att=h("button",{class:"ib",title:"إرسال صورة","aria-label":"إرسال صورة",onclick:()=>file.click(),hidden:""});att.innerHTML=CAM;
+const btn=h("button",{class:"ib send","aria-label":"إرسال",onclick:()=>send()});btn.innerHTML=SND;
+const dots=()=>h("span",{class:"dots"},h("i"),h("i"),h("i"));
+function add(c,t,urls){const b=h("div",{class:"bub"});(urls||[]).forEach(u=>b.append(h("img",{src:u,alt:""})));if(t==null)b.append(dots());else b.append(document.createTextNode(t));log.append(h("div",{class:"msg "+c},c==="ai"?h("div",{class:"av"},"AI"):"",b));b.scrollIntoView({block:"end",behavior:"smooth"});return b}
+function drawPrev(){prev.replaceChildren(...imgs.map((x,i)=>h("div",{},h("img",{src:x.u,alt:""}),h("button",{"aria-label":"حذف",onclick:()=>{imgs.splice(i,1);drawPrev()}},"×"))))}
+file.addEventListener("change",async()=>{for(const f of[...file.files].slice(0,3-imgs.length)){const b=await shrink(f);if(b){imgs.push({b,u:URL.createObjectURL(b)});drawPrev()}else add("ai","ما قدرت أقرأ هذي الصورة، جرّب صورة ثانية بصيغة JPG أو PNG.")}file.value=""});
+ta.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&matchMedia("(pointer:fine)").matches){e.preventDefault();send()}});
+ta.addEventListener("input",()=>{ta.style.height="auto";ta.style.height=Math.min(ta.scrollHeight,120)+"px"});
+(typeof claude==="undefined"?Promise.resolve(null):claude.use("sample")).then(async s=>{if(s&&s.limits&&(await s.limits()).images)att.hidden=false}).catch(()=>{});
+const chips=h("div",{class:"chips"},(adv?["هاتف للألعاب","أفضل كاميرا","هاتف اقتصادي","لابتوب للدراسة","ساعة للآيفون","سماعة اقتصادية"]:["الجهاز ما يشحن","الشاشة مكسورة","دخله ماي","يسخن كثير","بطيء ويعلق"]).map(t=>h("button",{class:"chip",onclick:()=>send(t)},t)));
+async function send(txt){
+if(busy)return;const t=(txt??ta.value).trim();if(!t&&!imgs.length)return;busy=true;
+ta.value="";ta.style.height="";chips.remove();
+const mine=imgs;imgs=[];drawPrev();btn.disabled=true;
+const q=t||"هذي صورة جهازي، شنو المشكلة؟";
+add("me",q,mine.map(x=>x.u));hist.push({role:"user",content:q});
+const out=add("ai",null);
+try{
+const sample=typeof claude==="undefined"?null:await claude.use("sample");
+if(!sample){hist.pop();out.textContent="الدردشة غير متاحة في هذه الصفحة حالياً.";return}
+const ctx=adv?ADV():"الجهاز: "+S.b.n+" "+S.dv+"\n\n"+SYS;
+const msgs=hist.slice(-7).map((m,i)=>i===0?{role:"user",content:ctx+"\n\nرسالة المستخدم: "+m.content}:m);
+if(mine.length)msgs[msgs.length-1]={role:"user",content:msgs[msgs.length-1].content+"\n(أرفق المستخدم "+mine.length+" صورة للجهاز، حللها)"};
+const o={cache:false,modelTier:tier,onText:({text})=>{out.textContent=text}};
+if(mine.length)o.images=mine.map(x=>x.b);
+const r=await sample(msgs,o);
+out.textContent=r.text;hist.push({role:"assistant",content:r.text});out.scrollIntoView({block:"end",behavior:"smooth"});
+}catch(e){
+const c=e&&e.code;out.textContent=c==="not_granted"?"لازم توافق على الإذن لتشتغل الدردشة.":c==="rate_limited"?(e.reason==="usage_limit"?"وصل حسابك لحد الاستخدام حالياً، جرّب بعد فترة.":"الدردشة مشغولة الحين، أرسل رسالتك بعد لحظات."):"صار خلل مؤقت ("+(c||"?")+"). رسالتك رجعت للخانة، أعد إرسالها.";
+if(c&&c!=="not_granted"&&c!=="rate_limited")tier="quick";
+hist.pop();ta.value=q===t?t:"";imgs=mine;drawPrev();
+}finally{busy=false;btn.disabled=false}}
+add("ai",adv?"هلا! أساعدك تختار. قلي: شنو تريد تشتري وشنو راح تستخدمه؟ (مثلاً هاتف للألعاب أو لابتوب للدراسة). وشكد ميزانيتك تقريباً؟":"هلا! وش المشكلة اللي تواجهك في "+S.dv+"؟ اكتبها أو أرسل صورة للعطل وأنا أساعدك خطوة بخطوة.");
+app.append(navb(adv?"مساعد الشراء":S.b.n+" / "+S.dv+" / دردشة",()=>adv?go("home"):go("device")),h("div",{class:"ch-head"},h("div",{class:"av"},"AI"),h("div",{},h("b",{},adv?"مساعد الشراء":"مساعد الأعطال"),h("span",{},adv?"قلي ميزانيتك واستخدامك":"اسألني عن "+S.dv))),log,chips,adv?h("div",{class:"chips"},h("span",{class:"note"},"الميزانية:"),...["أقل من 300$","300 إلى 600$","600 إلى 1000$","أكثر من 1000$"].map(t=>h("button",{class:"chip",onclick:e=>{e.currentTarget.parentNode.remove();send("ميزانيتي "+t)}},t))):"",h("div",{class:"composer"},prev,h("div",{class:"pill"},att,ta,btn),file))}
+
+// V3R human support: separate from the existing AI troubleshooting assistant.
+const V3R_SUPABASE_URL="https://mvuecvtucqwtcjrjvqlh.supabase.co";
+const V3R_SUPABASE_KEY="sb_publishable_-VW3s4sSOjdBEwcnC-sguQ_DLStebpy";
+let v3rDb=null, v3rUser=null, v3rRole="user", v3rConversation=null, v3rChannel=null, v3rPoll=null;
+function v3rClient(){
+ if(!window.supabase||!window.supabase.createClient)throw new Error("تعذر تحميل مكتبة الاتصال. حدّث الصفحة وجرب مرة ثانية.");
+ if(!v3rDb)v3rDb=window.supabase.createClient(V3R_SUPABASE_URL,V3R_SUPABASE_KEY);
+ return v3rDb;
+}
+function supportPage(){
+ const title=navb("الدعم الفني",()=>{cleanupSupport();go("home")});
+ app.append(title,h("h2",{},"تواصل مع موظف V3R"),h("p",{class:"support-muted"},"هنا تتواصل ويا شخص من فريق الدعم، والرسائل تنحفظ بحسابك."));
+ const area=h("div",{});
+ app.append(area);
+ loadSupport(area);
+}
+function cleanupSupport(){
+ if(v3rChannel&&v3rDb){v3rDb.removeChannel(v3rChannel);v3rChannel=null}
+ if(v3rPoll){clearInterval(v3rPoll);v3rPoll=null}
+ v3rConversation=null;
+}
+function supportNotice(parent,msg){
+ const n=h("p",{class:"support-muted"},msg);parent.append(n);return n;
+}
+async function loadSupport(area){
+ area.replaceChildren(supportNotice(area,"جاري الاتصال..."));
+ try{
+  const db=v3rClient();
+  const {data:{session}}=await db.auth.getSession();
+  v3rUser=session?.user||null;
+  if(!v3rUser){renderSupportAuth(area);return}
+  const {data:profile,error}=await db.from("profiles").select("role").eq("id",v3rUser.id).maybeSingle();
+  if(error)throw error;
+  v3rRole=profile?.role||"user";
+  if(v3rRole==="staff"){await renderStaffInbox(area);return}
+  await renderCustomerSupport(area);
+ }catch(e){area.replaceChildren(h("p",{},"تعذر فتح الدعم: "+(e.message||"خطأ غير معروف")),h("p",{class:"support-muted"},"تأكد من تنفيذ كود إعداد قاعدة البيانات في Supabase أولاً."),h("button",{class:"support-action secondary",onclick:()=>loadSupport(area)},"إعادة المحاولة"))}
+}
+function renderSupportAuth(area){
+ area.replaceChildren();
+ const panel=h("div",{class:"support-panel"});
+ const email=h("input",{type:"email",placeholder:"البريد الإلكتروني",autocomplete:"email"});
+ const password=h("input",{type:"password",placeholder:"كلمة المرور",autocomplete:"current-password"});
+ const status=h("p",{class:"support-muted"});
+ const login=h("button",{class:"support-action",onclick:()=>authAction("login") },"تسجيل الدخول");
+ const signup=h("button",{class:"support-action secondary",onclick:()=>authAction("signup")},"إنشاء حساب");
+ async function authAction(kind){
+  status.textContent="جاري التنفيذ...";
+  try{
+   const db=v3rClient();let result;
+   if(kind==="login")result=await db.auth.signInWithPassword({email:email.value.trim(),password:password.value});
+   else result=await db.auth.signUp({email:email.value.trim(),password:password.value});
+   if(result.error)throw result.error;
+   if(kind==="signup"&&!result.data.session){status.textContent="تم إنشاء الحساب. افتح بريدك الإلكتروني وأكد التسجيل، ثم ارجع وسجّل الدخول.";return}
+   await loadSupport(area);
+  }catch(e){status.textContent=e.message||"تعذر إكمال العملية."}
+ }
+ panel.append(h("b",{},"سجّل دخولك حتى تراسل فريق الدعم"),email,password,h("div",{class:"support-row"},login,signup),status);
+ area.append(panel);
+}
+async function renderCustomerSupport(area){
+ area.replaceChildren();
+ const panel=h("div",{class:"support-panel"});
+ const email=h("p",{class:"support-muted"},"الحساب: "+(v3rUser.email||""));
+ const logout=h("button",{class:"support-action secondary",onclick:async()=>{cleanupSupport();await v3rClient().auth.signOut();await loadSupport(area)}},"تسجيل خروج");
+ const thread=h("div",{class:"support-thread"});
+ const input=h("textarea",{rows:"2",placeholder:"اكتب رسالتك للموظف..."});
+ const send=h("button",{class:"support-action",onclick:sendCustomerMessage},"إرسال");
+ const status=h("p",{class:"support-muted"});
+ panel.append(email,logout,h("h3",{},"محادثتك مع الدعم"),thread,input,send,status);
+ area.append(panel);
+ async function getOrCreateConversation(){
+  const db=v3rClient();
+  const {data,error}=await db.from("conversations").select("*").eq("user_id",v3rUser.id).eq("status","open").order("created_at",{ascending:false}).limit(1).maybeSingle();
+  if(error)throw error;
+  if(data)return data;
+  const created=await db.from("conversations").insert({user_id:v3rUser.id,status:"open"}).select().single();
+  if(created.error)throw created.error;return created.data;
+ }
+ async function refreshMessages(){
+  if(!v3rConversation)return;
+  const {data,error}=await v3rClient().from("messages").select("*").eq("conversation_id",v3rConversation.id).order("created_at",{ascending:true});
+  if(error)throw error;
+  thread.replaceChildren();
+  if(!data?.length)supportNotice(thread,"اكتب رسالتك، وراح يشوفها الموظف ويرد عليك من لوحة الدعم.");
+  (data||[]).forEach(m=>thread.append(h("div",{class:"support-msg "+(m.sender_id===v3rUser.id?"mine":"theirs")},(m.sender_role==="staff"?"موظف V3R: ":"أنت: ")+m.body)));
+  thread.scrollTop=thread.scrollHeight;
+ }
+ async function sendCustomerMessage(){
+  const body=input.value.trim();if(!body)return;
+  send.disabled=true;status.textContent="جاري إرسال الرسالة...";
+  try{
+   if(!v3rConversation)v3rConversation=await getOrCreateConversation();
+   const {error}=await v3rClient().from("messages").insert({conversation_id:v3rConversation.id,sender_id:v3rUser.id,sender_role:"user",body});
+   if(error)throw error;
+   input.value="";status.textContent="وصلت رسالتك. انتظر رد الموظف.";await refreshMessages();
+  }catch(e){status.textContent=e.message||"فشل إرسال الرسالة."}
+  finally{send.disabled=false}
+ }
+ try{
+  v3rConversation=await getOrCreateConversation();await refreshMessages();
+  if(v3rChannel)v3rClient().removeChannel(v3rChannel);
+  v3rChannel=v3rClient().channel("v3r-user-"+v3rConversation.id).on("postgres_changes",{event:"*",schema:"public",table:"messages",filter:"conversation_id=eq."+v3rConversation.id},refreshMessages).subscribe();
+  v3rPoll=setInterval(()=>refreshMessages().catch(()=>{}),7000);
+ }catch(e){status.textContent="تعذر تحميل المحادثة: "+(e.message||"")}
+}
+async function renderStaffInbox(area){
+ area.replaceChildren();
+ const header=h("div",{class:"support-row"},h("b",{},"لوحة موظف V3R"),h("span",{class:"support-muted"},v3rUser.email||""),h("button",{class:"support-action secondary",onclick:async()=>{cleanupSupport();await v3rClient().auth.signOut();await loadSupport(area)}},"تسجيل خروج"));
+ const list=h("div",{class:"support-list"});
+ const detail=h("div",{class:"support-panel"});
+ area.append(header,h("p",{class:"support-muted"},"اختر محادثة حتى تشوف الرسائل وترد على صاحبها."),list,detail);
+ async function refreshInbox(){
+  const {data,error}=await v3rClient().from("conversations").select("id,user_id,status,created_at,profiles(email)").order("created_at",{ascending:false});
+  if(error)throw error;
+  list.replaceChildren();
+  (data||[]).forEach(c=>list.append(h("button",{class:"support-item",onclick:()=>openStaffConversation(c)},h("b",{},c.profiles?.email||"مستخدم"),h("small",{},"الحالة: "+c.status+" · "+new Date(c.created_at).toLocaleString("ar-IQ")))));
+  if(!data?.length)supportNotice(list,"ماكو محادثات حالياً.");
+ }
+ async function openStaffConversation(c){
+  cleanupSupport();v3rConversation=c;detail.replaceChildren(h("b",{},"محادثة المستخدم"),h("p",{class:"support-muted"},c.profiles?.email||c.user_id));
+  const thread=h("div",{class:"support-thread"}),input=h("textarea",{rows:"2",placeholder:"اكتب ردك..."});
+  const send=h("button",{class:"support-action",onclick:sendStaffMessage},"إرسال الرد");
+  const close=h("button",{class:"support-action secondary",onclick:closeConversation},"إنهاء المحادثة");
+  const status=h("p",{class:"support-muted"});
+  detail.append(thread,input,h("div",{class:"support-row"},send,close),status);
+  async function refresh(){
+   const {data,error}=await v3rClient().from("messages").select("*").eq("conversation_id",c.id).order("created_at",{ascending:true});
+   if(error)throw error;thread.replaceChildren();
+   (data||[]).forEach(m=>thread.append(h("div",{class:"support-msg "+(m.sender_id===v3rUser.id?"mine":"theirs")},(m.sender_role==="staff"?"أنت (الموظف): ":"المستخدم: ")+m.body)));
+   thread.scrollTop=thread.scrollHeight;
+  }
+  async function sendStaffMessage(){
+   const body=input.value.trim();if(!body)return;send.disabled=true;status.textContent="جاري الإرسال...";
+   const {error}=await v3rClient().from("messages").insert({conversation_id:c.id,sender_id:v3rUser.id,sender_role:"staff",body});
+   if(error)status.textContent=error.message;else{input.value="";status.textContent="تم إرسال الرد.";await refresh()}
+   send.disabled=false;
+  }
+  async function closeConversation(){
+   const {error}=await v3rClient().from("conversations").update({status:"closed"}).eq("id",c.id);
+   if(error)status.textContent=error.message;else{status.textContent="تم إنهاء المحادثة.";await refreshInbox()}
+  }
+  await refresh();
+  v3rChannel=v3rClient().channel("v3r-staff-"+c.id).on("postgres_changes",{event:"*",schema:"public",table:"messages",filter:"conversation_id=eq."+c.id},refresh).subscribe();
+  v3rPoll=setInterval(()=>refresh().catch(()=>{}),7000);
+ }
+ try{await refreshInbox();v3rPoll=setInterval(()=>refreshInbox().catch(()=>{}),10000)}catch(e){detail.textContent="تعذر تحميل المحادثات: "+(e.message||"")}
+}
+
+function stagger(){document.querySelectorAll(".g2>.tile,details,.chip,.gc").forEach((e,i)=>{e.style.animationDelay=Math.min(i,16)*40+"ms"})}
+const TIPS=[["أطِل عمر البطارية",["اشحن بين 20% و80% قدر الإمكان.","تجنّب الشحن أثناء اللعب أو بالحرارة العالية.","استخدم شاحناً وكابلاً أصليين أو معتمدين."]],["حافظ على أمان جهازك",["حدّث النظام والتطبيقات باستمرار.","نزّل التطبيقات من المتاجر الرسمية فقط.","فعّل قفل الشاشة والتحقق بخطوتين."]],["وفّر مساحة وأداء",["احذف التطبيقات والملفات التي لا تستخدمها.","انقل الصور للسحابة أو للكمبيوتر.","أعد تشغيل الجهاز مرة بالأسبوع."]],["احمِ جهازك من الكسر والماء",["استخدم واقي شاشة وغلافاً جيداً.","إذا وقع بالماء أطفئه فوراً ولا تشحنه وروح فني.","جفّف فتحة الشحن قبل أي شحن."]],["احفظ بياناتك",["خذ نسخة احتياطية للصور وجهات الاتصال بشكل دوري.","سجّل دخولك بحساب جوجل أو آبل لاسترجاع بياناتك.","لا تحذف شيئاً مهماً قبل التأكد من النسخة."]]];
+function tipsBox(){return h("div",{},h("h2",{},"نصائح سريعة"),...TIPS.map((t,i)=>h("details",{},h("summary",{},h("span",{class:"n"},String(i+1)),t[0]),h("ol",{},t[1].map(x=>h("li",{},x))))))}
+function saveLast(){try{localStorage.setItem("v3r-last",JSON.stringify({b:S.b.id,f:S.f&&S.f.n,dv:S.dv}))}catch(e){}}
+function lastBtn(){try{const l=JSON.parse(localStorage.getItem("v3r-last")||"null");if(!l)return"";const b=BRANDS.find(x=>x.id===l.b),f=b&&b.d.find(x=>x.n===l.f);if(!b||!f)return"";return h("button",{class:"gc",style:"--c:"+b.c,onclick:()=>go("device",b,l.dv,f)},ico("phone",24),h("div",{},h("b",{},"آخر جهاز: "+l.dv),h("p",{},"ارجع لمشاكله بضغطة")))}catch(e){return""}}
+function theme(){const r=document.documentElement;const d=r.dataset.theme==="dark"||(!r.dataset.theme&&matchMedia("(prefers-color-scheme: dark)").matches);r.dataset.theme=d?"light":"dark";try{localStorage.setItem("v3r-theme",r.dataset.theme)}catch(e){}}
+function snap(){return{v:S.v,tab:S.tab||"fix",b:S.b&&S.b.id,dv:S.dv,f:S.f&&S.f.n,g:S.g&&S.g[0],sub:S.sub&&S.sub[0]}}
+function push(){try{history.pushState(snap(),"")}catch(e){}}
+function restore(o){const b=BRANDS.find(x=>x.id===o.b)||null,g=G.find(x=>x[0]===o.g)||null;S={v:o.v,tab:o.tab,b,dv:o.dv,f:b?b.d.find(x=>x.n===o.f)||null:null,g,sub:g?g[4].find(x=>x[0]===o.sub)||null:null};if((["brand","family","device","chat"].includes(S.v)&&!S.b)||(["gcat","glist"].includes(S.v)&&!S.g)||(S.v==="glist"&&!S.sub)||(S.v==="family"&&!S.f))S={v:"home",tab:S.tab,b:null,dv:null};render()}
+window.addEventListener("popstate",e=>{if(e.state&&e.state.v)restore(e.state);else{S={v:"home",tab:S.tab,b:null,dv:null};render()}});
+try{const t=localStorage.getItem("v3r-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+try{history.replaceState(snap(),"")}catch(e){}
+const _render=render;render=function(){_render();if(S.v==="home"){const b=h("button",{class:"support-card",onclick:()=>go("support")},h("span",{},"✉️"),h("div",{},h("b",{},"تواصل مع موظف الدعم"),h("small",{},"راسل فريق V3R وتابع الرد من داخل الموقع")));app.insertBefore(b,app.querySelector(".foot")||null)}if(S.v!=="adv"&&S.v!=="chat")app.append(h("footer",{class:"foot"},"V3R · دليلك لإصلاح وشراء الأجهزة"));stagger()};
+render();
+</script>
+</body>
+</html>
