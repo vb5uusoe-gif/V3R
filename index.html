@@ -326,8 +326,7 @@ function renderSupportAuth(area){
  const status=h("p",{class:"support-muted"});
  const login=h("button",{class:"support-action",onclick:()=>authAction("login") },"تسجيل الدخول");
  const signup=h("button",{class:"support-action secondary",onclick:()=>authAction("signup")},"إنشاء حساب");
- async function authAction(kind){
-  status.textContent="جاري التنفيذ...";
+ if(!email.value.trim()){status.textContent="اكتب البريد الإلكتروني أولاً.";return;}
 if(!email.value.trim()){status.textContent="اكتب البريد الإلكتروني أولاً.";return;
   status.textContent="جاري التنفيذ...";
   try{
