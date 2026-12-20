@@ -328,6 +328,8 @@ function renderSupportAuth(area){
  const signup=h("button",{class:"support-action secondary",onclick:()=>authAction("signup")},"إنشاء حساب");
  async function authAction(kind){
   status.textContent="جاري التنفيذ...";
+if(!email.value.trim()){status.textContent="اكتب البريد الإلكتروني أولاً.";return;
+  status.textContent="جاري التنفيذ...";
   try{
    const db=v3rClient();let result;
    if(kind==="login")result=await db.auth.signInWithPassword({email:email.value.trim(),password:password.value});
